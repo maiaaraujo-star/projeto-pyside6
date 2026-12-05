@@ -1,0 +1,1 @@
+"""Componentes gráficos da aplicação."""
