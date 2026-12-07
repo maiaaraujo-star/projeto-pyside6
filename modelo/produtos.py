@@ -1,4 +1,4 @@
-"""Classes de produto e item de estoque."""
+"""Modelos de produto e item de estoque."""
 
 from decimal import Decimal, InvalidOperation
 

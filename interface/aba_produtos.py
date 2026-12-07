@@ -17,7 +17,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from model.produtos import Produto
+from modelo.produtos import Produto
 
 
 class AbaProdutos(QWidget):

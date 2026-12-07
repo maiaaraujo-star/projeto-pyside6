@@ -2,7 +2,7 @@ from decimal import Decimal
 
 import pytest
 
-from model.produtos import ItemEstoque, Produto
+from modelo.produtos import ItemEstoque, Produto
 
 
 def criar_produto(

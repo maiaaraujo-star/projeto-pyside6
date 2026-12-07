@@ -101,7 +101,7 @@ projeto e seu estado de implementação.
 │   └── diagrama_de_classes.md
 ├── interface/
 │   └── aba_produtos.py
-├── model/
+├── modelo/
 │   └── produtos.py
 ├── tests/
 │   └── test_produtos.py
